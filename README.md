@@ -8,7 +8,7 @@ Each folder has the HTML, plain text where it exists, and a desktop preview. Mer
 - **Trigger:** right after a ticket order completes. One email per order to the buyer, not one per attendee.
 - **Audience:** everyone who buys a pass. One version each for General, Pro and VIP.
 - **Subject:** "Your ETHConf General pass is confirmed" (Pro and VIP swap the pass name). Preheader: "Your <Tier> pass is confirmed for June 14-15 at the Javits Center in New York City."
-- **Main CTA:** "Create your social banner", linking to https://ethconf.com/social-banner, with the caption "Make your ETHConf banner and share on X that you're going." Smaller buttons for the ticket page and calendars.
+- **Layout:** order confirmed, your order, your pass includes, "Share that you're going" with a quiet "Create your social banner" button linking to https://ethconf.com/social-banner, referral (friends get 10% off), then help lines. Smaller buttons for the ticket page and calendars.
 - **Merge fields:** FirstName (the greeting reads "Hi," when empty), PassType, Quantity, AmountPaid, ORDER_ID, TicketURL, REFERRAL_URL, REFERRAL_CODE, CALENDAR_GOOGLE_URL, CALENDAR_ICS_URL.
 - **Status:** draft, not uploaded.
 - **Open questions:**
