@@ -1,0 +1,27 @@
+June 14–15, 2027 · New York City
+
+ETHConf prices are going up.
+
+Current pricing ends {{Date}} at 11:59 PM ET. Complete your registration before the deadline to secure your pass at the current rate.
+
+Secure current pricing: {{CheckoutRecoveryLink}}
+
+YOUR SELECTED PASS
+{{PassType}} pass
+{{{PassBenefitsText}}}
+
+Current price: {{#if DiscountActive}}{{DiscountedPrice}}{{else}}{{CurrentPrice}}{{/if}}
+After the deadline: {{#if DiscountActive}}{{NextTierDiscountedPrice}}{{else}}{{NextTierPrice}}{{/if}}
+Save {{#if DiscountActive}}{{SavingsBeforeIncreaseDiscounted}}{{else}}{{SavingsBeforeIncrease}}{{/if}} by registering before prices increase.
+{{#if DiscountActive}}Includes your extra 10% off with code {{DiscountCode}}, valid through {{ExpiryDate}} at 11:59 PM ET.{{/if}}
+
+Have questions about your pass or need help checking out? Reply to this email.
+
+ETHConf. The World's Largest Institutional Ethereum Event
+June 14–15 | Javits Center, New York City
+Tickets: https://ethconf.com/tickets?ref=7YI37CONF27
+X: https://x.com/ethconf
+LinkedIn: https://www.linkedin.com/showcase/ethereumconf/
+
+You're receiving this because you started checkout for an ETHConf pass.
+Unsubscribe: {{UNSUBSCRIBE_URL}}  |  (c) ETHGlobal

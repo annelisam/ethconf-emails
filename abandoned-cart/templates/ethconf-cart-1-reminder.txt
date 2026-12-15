@@ -1,0 +1,23 @@
+June 14–15, 2027 · New York City
+
+Your ETHConf pass is waiting.
+
+Your {{PassType}} pass is still in your cart. Join 2,500+ attendees and connect with the institutions and innovators shaping the future of global finance.
+
+{{PassType}} pass
+{{CurrentPrice}} (was {{FullPrice}})
+Save {{TotalSavings}}
+{{{PassBenefitsText}}}
+
+Complete your registration: {{CheckoutRecoveryLink}}
+
+Have questions about your pass or need help checking out? Reply to this email.
+
+ETHConf. The World's Largest Institutional Ethereum Event
+June 14–15 | Javits Center, New York City
+Tickets: https://ethconf.com/tickets?ref=7YI37CONF27
+X: https://x.com/ethconf
+LinkedIn: https://www.linkedin.com/showcase/ethereumconf/
+
+You're receiving this because you started checkout for an ETHConf pass.
+Unsubscribe: {{UNSUBSCRIBE_URL}}  |  (c) ETHGlobal

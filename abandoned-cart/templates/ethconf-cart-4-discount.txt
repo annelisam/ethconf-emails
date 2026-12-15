@@ -1,0 +1,27 @@
+June 14–15, 2027 · New York City
+
+An extra 10% off your ETHConf pass.
+
+There’s still time to join us in New York. Take an additional 10% off your selected pass when you complete your registration.
+
+YOUR EXCLUSIVE CODE: {{DiscountCode}}
+Use this code at checkout. Valid through {{ExpiryDate}} at 11:59 PM ET.
+
+Claim your 10% off: {{DiscountCheckoutLink}}
+
+{{PassType}} pass
+{{DiscountedPrice}} (was {{CurrentPrice}})
+Total savings of {{TotalSavings}} against the {{FullPrice}} full price.
+Includes your extra 10% off.
+{{{PassBenefitsText}}}
+
+Have questions about your pass or need help checking out? Reply to this email.
+
+ETHConf. The World's Largest Institutional Ethereum Event
+June 14–15 | Javits Center, New York City
+Tickets: https://ethconf.com/tickets?ref=7YI37CONF27
+X: https://x.com/ethconf
+LinkedIn: https://www.linkedin.com/showcase/ethereumconf/
+
+You're receiving this because you started checkout for an ETHConf pass.
+Unsubscribe: {{UNSUBSCRIBE_URL}}  |  (c) ETHGlobal
