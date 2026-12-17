@@ -33,8 +33,8 @@ Three emails per pass type, 9 in all (General, Pro, VIP). `templates/` has the m
 
 | Email | Trigger | Subject | Main CTA and link |
 |---|---|---|---|
-| 1. Reminder | 1–2 hours after the cart is left | "Your ETHConf pass is waiting" | "Complete your registration" → `{{CheckoutRecoveryLink}}` |
-| 2. Extra 10% off | 48–72 hours after | "An extra 10% off your ETHConf pass" | "Claim your 10% off" → `{{DiscountCheckoutLink}}` (same as the recovery link until auto-apply exists) |
+| 1. Reminder | 24 hours after the cart is left | "Your ETHConf pass is waiting" | "Complete your registration" → `{{CheckoutRecoveryLink}}` |
+| 2. Extra 10% off | 1 week (7 days) | "An extra 10% off your ETHConf pass" | "Claim your 10% off" → `{{DiscountCheckoutLink}}` (same as the recovery link until auto-apply exists) |
 | 3. Price increase note | 24 hours before a real price deadline | "ETHConf prices increase on {{PriceIncreaseDate}}" | "Secure current pricing" → `{{CheckoutRecoveryLink}}` |
 
 - **Audience:** people who started checkout, gave an email, and haven't bought.
