@@ -1,6 +1,6 @@
 # ETHConf emails
 
-The automated and scheduled ETHConf emails, as HTML. Every one is a draft. None are live. Nothing is sent or scheduled yet.
+The ETHConf abandoned cart emails and the purchase confirmation email, as HTML. Every one is a draft. None are live. Nothing is sent or scheduled yet.
 
 Each folder has the HTML, plain text where it exists, and a desktop preview. Merge fields use Handlebars: `{{Field}}`, and `{{{Field}}}` for raw HTML.
 
@@ -41,26 +41,5 @@ Three emails per pass type, 9 in all (General, Pro, VIP). `templates/` has the m
 - **Merge fields:** PassType, PassLabel, PassColor, PassBenefitsHtml, CurrentPrice, FullPrice, TotalSavings, CheckoutRecoveryLink, UNSUBSCRIBE_URL. Email 2 adds DiscountedPrice, DiscountCode, ExpiryDate, DiscountCheckoutLink. Email 3 adds Date, PriceIncreaseDate, NextTierPrice, SavingsBeforeIncrease, DiscountActive, and the discounted versions of those (NextTierDiscountedPrice, SavingsBeforeIncreaseDiscounted).
 - **Status:** draft, not built, not live.
 - **Open questions:**
-  - Should Email 2 run while the Winter Sale is live? The default is no.
   - Can the checkout link restore the cart and keep the pass they picked?
   - Which timing does Kartik want: 24 hours and 1 week, or the 1–2 hour, 48–72 hour plan above?
-
-## 3. Super Early Bird final notice (`final-notice-dec16/`)
-- **Trigger:** scheduled send, Wed Dec 16, 9:17 AM ET.
-- **Audience:** the full ETHConf mailing list, with 2027 ticket buyers removed first.
-- **Subject:** "48 hours left for Super Early Bird passes to ETHConf". Two other options are in `email-3-48hr-subjects.txt`.
-- **Main CTA:** "Get your pass" → https://ethconf.com/tickets (tracked link).
-- **Merge fields:** none besides the unsubscribe link.
-- **Status:** draft. The final version lives in SendGrid and needs my OK before it's saved there.
-- **Open questions:** the date wording in this file needs a check against the SendGrid draft. Super Early Bird ends Fri Dec 18 at 11:59 PM ET, and new prices start Sat Dec 19.
-
-## 4. Winter Sale (`winter-sale/`)
-Two emails. Subject options are in `subjects.txt`.
-- **Launch, Thu Dec 24:** "ETHConf Winter Sale: 20% off every pass through January 8". Main CTA "Get 20% Off Your Pass", linking to the Winter Sale link.
-- **Last call, Thu Jan 7:** "Last call: the ETHConf Winter Sale ends Friday". Main CTA "Get Your Pass", linking to the Winter Sale link.
-- **Audience:** the full ETHConf mailing list, with buyers removed.
-- **Merge fields:** none besides the unsubscribe link.
-- **Status:** drafts, not uploaded. The Jan 5 reminder isn't drafted yet.
-- **Open questions:**
-  - Show the savings against full price (up to $2,000) or against Early Bird (up to $200)?
-  - Start Dec 24 or Dec 28?
